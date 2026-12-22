@@ -1,3 +1,4 @@
+
 # សួស្តី, I'm Tharin. I go by Rasen.
 
 Software Engineer · Cambodia 🇰🇭
@@ -19,4 +20,4 @@ Currently exploring Go, distributed systems, and software architecture.
 [![GitHub](https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white)](https://github.com/KruyTharin)
 [![Telegram](https://img.shields.io/badge/Telegram-18181B?style=flat-square&logo=telegram&logoColor=white)](https://t.me/rayleigh_si)
 [![X](https://img.shields.io/badge/X-18181B?style=flat-square&logo=x&logoColor=white)](https://twitter.com/rinz_dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kruy-tharin-26469b261/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181B?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tharin-kruy-26469b261/)
